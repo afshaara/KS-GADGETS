@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KS Gadgets - Premium RC Cars</title>
+    <!-- FontAwesome for store icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <div class="brand-block">
+                <div class="brand-logo">KS</div>
+                <div class="brand-text">
+                    <h1>KS Gadgets</h1>
+                    <p>Velocity Drift & Hobby</p>
+                </div>
+            </div>
+            <a href="https://wa.me" target="_blank" class="btn-order-nav">
+                <i class="fab fa-whatsapp"></i> Chat to Order
+            </a>
+        </div>
+    </header>
+
+    <!-- Essential Store Policy Notice -->
+    <div class="notice-banner">
+        <i class="fas fa-video"></i> Unboxing video is strictly mandatory for any delivery claims.
+    </div>
+
+    <!-- Main Branding / Hero Display Area -->
+    <section class="hero-section">
+        <span class="hero-tag">Premium RC Toy Shop</span>
+        <h2>Unleash Premium Performance</h2>
+        <p>High-speed 4WD drift cars, rugged metallic off-road SUVs, and hobby electronics delivered directly to your home.</p>
+        <div class="hero-badges">
+            <div class="badge-item"><i class="fas fa-truck"></i> Tamil Nadu Shipping</div>
+            <div class="badge-item"><i class="fas fa-car-side"></i> RC Velocity Drift</div>
+        </div>
+    </section>
+
+    <!-- Product Grid Listing -->
+    <main class="catalog-container">
+        <h3 class="section-title">Featured Inventory</h3>
+        
+        <div class="product-grid">
+            
+            <!-- Item 1: Drift Car -->
+            <div class="product-card">
+                <div>
+                    <div class="card-image-placeholder">
+                        <i class="fas fa-car-side"></i>
+                        <span class="card-tag">4WD Drift</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>High-Speed Precision Drift Car</h4>
+                        <p>Equipped with specialty slick tires for high speed, low resistance, and perfectly balanced corner slides.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button onclick="orderViaWhatsApp('High-Speed Precision Drift Car')" class="btn-whatsapp-order">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp DM
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 2: G-Wagon -->
+            <div class="product-card">
+                <div>
+                    <div class="card-image-placeholder">
+                        <i class="fas fa-truck-monster"></i>
+                        <span class="card-tag blue">Metal Body</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>G-Wagon Off-Road SUV</h4>
+                        <p>Premium weighted metal alloy shell with deep tire treads, responsive suspension, scale LEDs, and rear smoke exhausts.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button onclick="orderViaWhatsApp('G-Wagon Off-Road SUV with Smoke Effects')" class="btn-whatsapp-order">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp DM
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 3: Jet Aircraft -->
+            <div class="product-card">
+                <div>
+                    <div class="card-image-placeholder">
+                        <i class="fas fa-jet-fighter"></i>
+                        <span class="card-tag amber">Specialty Gadget</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>L0712 RC Fighter Jet</h4>
+                        <p>Aerodynamic stunt multi-channel remote aircraft packaged securely in retail packaging for immediate unboxing.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button onclick="orderViaWhatsApp('L0712 RC Fighter Jet')" class="btn-whatsapp-order">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp DM
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer Disclaimer & Social Links -->
+    <footer>
+        <p>© 2026 KS Gadgets Toy Shop. All Rights Reserved.</p>
+        <div class="footer-socials">
+            <a href="https://instagram.com__" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <!-- Interactive Intent Forwarding Script -->
+    <script>
+        function orderViaWhatsApp(productName) {
+            const phoneNumber = "919940991225"; 
+            const baseText = `Hello KS Gadgets! I want to order the following product from your website catalog:\n\n📦 *Product:* ${productName}\n\nPlease check stock and share overall pricing details with shipping.`;
+            const encodedText = encodeURIComponent(baseText);
+            window.open(`https://wa.me{phoneNumber}?text=${encodedText}`, '_blank');
+        }
+    </script>
+</body>
+</html>
